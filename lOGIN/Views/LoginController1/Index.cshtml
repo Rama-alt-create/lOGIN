@@ -1,0 +1,29 @@
+﻿@model lOGIN.Models.login
+
+<h2>Login</h2>
+
+<form asp-action="Login" method="post">
+
+    <div>
+        <label>Username</label>
+        <input asp-for="Username" class="form-control" />
+        <span asp-validation-for="Username" style="color:red"></span>
+    </div>
+
+    <br />
+
+    <div>
+        <label>Password</label>
+        <input asp-for="PasswordHash" type="password" class="form-control" />
+        <span asp-validation-for="PasswordHash" style="color:red"></span>
+    </div>
+
+    <br />
+
+    <button type="submit">Login</button>
+
+    <div style="color:red">
+        @Html.ValidationSummary()
+    </div>
+
+</form>
